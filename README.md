@@ -52,7 +52,7 @@ Computer Science undergrad building AI-powered applications, LLM workflows, and 
 ### GitHub Stats
 
 <!-- STATS:START -->
-- **Net Lines of Code**: 1,854,342
-- **Additions**: $\color{#2ea44f}{+2,106,213}$
-- **Deletions**: $\color{#da3633}{-251,871}$
+- **Net Lines of Code**: 1,854,352
+- **Additions**: $\color{#2ea44f}{+2,106,225}$
+- **Deletions**: $\color{#da3633}{-251,873}$
 <!-- STATS:END -->
