@@ -53,6 +53,6 @@ Computer Science undergrad building AI-powered applications, LLM workflows, and 
 
 <!-- STATS:START -->
 - **Net Lines of Code**: 1,854,352
-- **Additions**: $\color{#2ea44f}{+2,106,221}$
-- **Deletions**: $\color{#da3633}{-251,869}$
+- **Additions**: $\color{#2ea44f}{+2,106,220}$
+- **Deletions**: $\color{#da3633}{-251,868}$
 <!-- STATS:END -->
